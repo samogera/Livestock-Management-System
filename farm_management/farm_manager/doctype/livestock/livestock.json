@@ -1,0 +1,231 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-11-19 19:05:44.713699",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_info_tab",
+  "registry_number",
+  "name1",
+  "animal_type",
+  "animal_group",
+  "breed",
+  "column_break_parl",
+  "opening_valuation_rate",
+  "closing_valuation_rate",
+  "column_break_nyzs",
+  "status",
+  "date_of_acquire",
+  "additional_info_tab",
+  "breeding_stock",
+  "height",
+  "description",
+  "column_break_svke",
+  "method_acquired",
+  "treatment_tab",
+  "total_treatment_costs",
+  "livestock_treatments",
+  "feeding_tab",
+  "total_feeding_costs",
+  "livestock_feedings",
+  "image_tab",
+  "livestock_images"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Basic Info"
+  },
+  {
+   "fieldname": "registry_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Registry Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "animal_type",
+   "fieldtype": "Link",
+   "label": "Animal Type",
+   "options": "Animal Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "animal_group",
+   "fieldtype": "Link",
+   "label": "Animal Group",
+   "options": "Animal Group"
+  },
+  {
+   "fieldname": "breed",
+   "fieldtype": "Link",
+   "label": "Breed",
+   "options": "Breed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nSold\nDead\nMissing\nSlaughtered"
+  },
+  {
+   "fieldname": "date_of_acquire",
+   "fieldtype": "Date",
+   "label": "Date of Acquire",
+   "reqd": 1
+  },
+  {
+   "fieldname": "opening_valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Opening Valuation Rate",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "closing_valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Closing Valuation Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "additional_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Info"
+  },
+  {
+   "fieldname": "breeding_stock",
+   "fieldtype": "Select",
+   "label": "Breeding Stock",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "method_acquired",
+   "fieldtype": "Select",
+   "label": "Method Acquired",
+   "options": "Birth\nPurchased\nDonation"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "total_treatment_costs",
+   "fieldtype": "Currency",
+   "label": "Total Treatment Costs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "livestock_treatments",
+   "fieldtype": "Table",
+   "label": "Livestock Treatments",
+   "options": "Livestock Treatment"
+  },
+  {
+   "fieldname": "feeding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Feeding"
+  },
+  {
+   "fieldname": "total_feeding_costs",
+   "fieldtype": "Currency",
+   "label": "Total Feeding Costs",
+   "read_only": 1
+  },
+  {
+   "fieldname": "livestock_feedings",
+   "fieldtype": "Table",
+   "label": "Livestock Feedings",
+   "options": "Livestock Feeding"
+  },
+  {
+   "fieldname": "image_tab",
+   "fieldtype": "Tab Break",
+   "label": "Image"
+  },
+  {
+   "fieldname": "livestock_images",
+   "fieldtype": "Table",
+   "label": "Livestock Images",
+   "options": "Livestock Image"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "column_break_parl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nyzs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_svke",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-19 22:26:12.487823",
+ "modified_by": "Administrator",
+ "module": "Farm Manager",
+ "name": "Livestock",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Green",
+   "title": "Active"
+  },
+  {
+   "color": "Purple",
+   "title": "Missing"
+  },
+  {
+   "color": "Red",
+   "title": "Dead"
+  },
+  {
+   "color": "Blue",
+   "title": "Slaughtered"
+  },
+  {
+   "color": "Yellow",
+   "title": "Sold"
+  }
+ ]
+}

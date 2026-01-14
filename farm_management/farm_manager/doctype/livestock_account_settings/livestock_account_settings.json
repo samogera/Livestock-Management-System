@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-19 19:45:54.121561",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "debit_account",
+  "credit_account",
+  "treatments_debit_account",
+  "feedings_debit_account",
+  "write_off_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "debit_account",
+   "fieldtype": "Link",
+   "label": "Debit Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "credit_account",
+   "fieldtype": "Link",
+   "label": "Credit Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "treatments_debit_account",
+   "fieldtype": "Link",
+   "label": "Treatments Debit Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "feedings_debit_account",
+   "fieldtype": "Link",
+   "label": "Feedings Debit Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "write_off_account",
+   "fieldtype": "Link",
+   "label": "Write Off Account",
+   "options": "Account"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-19 22:22:16.070092",
+ "modified_by": "Administrator",
+ "module": "Farm Manager",
+ "name": "Livestock Account Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

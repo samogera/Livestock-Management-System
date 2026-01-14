@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:TRT-.{#####}",
+ "creation": "2025-11-19 19:16:12.532836",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_cngq",
+  "amended_from",
+  "entry_type",
+  "animal_id",
+  "group_id",
+  "veterinarian",
+  "treatment_date",
+  "journal_entry",
+  "column_break_hxlk",
+  "treatment_account",
+  "warehouse",
+  "product",
+  "valuation_rate",
+  "quantity",
+  "total_cost",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_cngq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Treatment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "label": "Entry Type",
+   "options": "Individual\nGroup"
+  },
+  {
+   "fieldname": "animal_id",
+   "fieldtype": "Link",
+   "label": "Animal ID",
+   "options": "Livestock"
+  },
+  {
+   "fieldname": "group_id",
+   "fieldtype": "Link",
+   "label": "Group ID",
+   "options": "Animal Group"
+  },
+  {
+   "fieldname": "veterinarian",
+   "fieldtype": "Link",
+   "label": "Veterinarian",
+   "options": "Veterinary"
+  },
+  {
+   "fieldname": "treatment_date",
+   "fieldtype": "Date",
+   "label": "Treatment Date"
+  },
+  {
+   "fieldname": "treatment_account",
+   "fieldtype": "Link",
+   "label": "Treatment Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Product",
+   "options": "Item"
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Valuation Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_hxlk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Journal Entry",
+   "options": "Journal Entry"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-11-19 21:54:51.870187",
+ "modified_by": "Administrator",
+ "module": "Farm Manager",
+ "name": "Treatment",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

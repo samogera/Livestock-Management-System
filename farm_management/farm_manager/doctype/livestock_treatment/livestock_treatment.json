@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-19 19:12:32.950284",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "treatment_id",
+  "product",
+  "quantity",
+  "cost",
+  "date"
+ ],
+ "fields": [
+  {
+   "fieldname": "treatment_id",
+   "fieldtype": "Link",
+   "label": "Treatment ID",
+   "options": "Treatment"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Product ",
+   "options": "Item"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-19 21:15:54.818337",
+ "modified_by": "Administrator",
+ "module": "Farm Manager",
+ "name": "Livestock Treatment",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
